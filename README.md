@@ -40,7 +40,7 @@ directly in the Now Bar / status-bar chip — always visible, zero interaction:
 ## 🧱 Why it doesn't work (the wall)
 
 Every public way to read Bluetooth accessory battery is blocked on Samsung One UI. Each was
-verified on a **Galaxy Z Flip7 (SM-F766B, One UI 8 / Android 16)** with Galaxy Buds2 Pro + Watch6
+verified on a **Galaxy Z Flip7 (SM-F766B, One UI 8.5 / Android 16)** with Galaxy Buds2 Pro + Watch6
 Classic connected:
 
 | Approach | Result | Detail |
