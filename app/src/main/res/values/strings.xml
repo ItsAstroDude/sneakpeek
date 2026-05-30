@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SneakPeek</string>
+    <string name="notif_channel_name">Bluetooth Battery</string>
+    <string name="notif_channel_desc">Live battery levels for connected Bluetooth devices</string>
+    <string name="service_running">SneakPeek is running</string>
+    <string name="service_stopped">SneakPeek is stopped</string>
+    <string name="no_devices">Waiting for Bluetooth devices…</string>
+</resources>
