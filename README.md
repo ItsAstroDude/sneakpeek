@@ -12,9 +12,8 @@
 
 ## ⚠️ Project status: shelved (may revisit)
 
-**The original goal — showing Galaxy Buds / Watch battery in the Now Bar — turned out to be
-impossible for a normal, sideloaded app on Samsung One UI.** Not a bug, not a missing line of
-code: it's a hard permission wall that Android/Samsung enforce. The full investigation is
+**The original goal — showing Galaxy Buds / Watch battery in the Now Bar turned out to be
+impossible for a normal, sideloaded app on Samsung One UI.** Not a bug: it's a hard permission wall that Android/Samsung enforce. The full investigation is
 documented below so a future attempt doesn't start from zero.
 
 The codebase **builds and runs**, and successfully:
